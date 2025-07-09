@@ -1,0 +1,14 @@
+{
+  "P001": {
+    "product_id": "P001",
+    "quantity": 1
+  },
+  "P003": {
+    "product_id": "P003",
+    "quantity": 2
+  },
+  "P005": {
+    "product_id": "P005",
+    "quantity": 1
+  }
+} 

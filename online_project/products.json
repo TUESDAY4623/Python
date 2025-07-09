@@ -1,0 +1,42 @@
+{
+  "P001": {
+    "type": "physical",
+    "product_id": "P001",
+    "name": "Laptop",
+    "price": 999.99,
+    "quantity_available": 10,
+    "weight": 2.5
+  },
+  "P002": {
+    "type": "physical",
+    "product_id": "P002",
+    "name": "Wireless Mouse",
+    "price": 29.99,
+    "quantity_available": 50,
+    "weight": 0.2
+  },
+  "P003": {
+    "type": "digital",
+    "product_id": "P003",
+    "name": "Python Programming Course",
+    "price": 49.99,
+    "quantity_available": 100,
+    "download_link": "https://example.com/courses/python"
+  },
+  "P004": {
+    "type": "digital",
+    "product_id": "P004",
+    "name": "E-Book: Data Structures",
+    "price": 19.99,
+    "quantity_available": 200,
+    "download_link": "https://example.com/ebooks/ds"
+  },
+  "P005": {
+    "type": "physical",
+    "product_id": "P005",
+    "name": "Mechanical Keyboard",
+    "price": 129.99,
+    "quantity_available": 15,
+    "weight": 1.2
+  }
+} 
